@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [2187-minimum-time-to-complete-trips](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Newton's Method
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [2187-minimum-time-to-complete-trips](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Two Pointers
 |  |
 | ------- |
