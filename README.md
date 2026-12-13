@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1094-car-pooling](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1094-car-pooling](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1094-car-pooling) |
 ## Interactive
 |  |
 | ------- |
@@ -140,5 +142,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [1094-car-pooling](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1094-car-pooling) |
+## Simulation
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
