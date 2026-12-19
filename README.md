@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Two Pointers
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VAISHNAVI273105/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
